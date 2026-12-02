@@ -7,6 +7,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Fixed
+
+- Rail: with an Obsidian theme loaded through `@quartz-themes/core` (3.x), `content: push` did not
+  push. Obsidian's app.css, which core puts in a layer above Quartz's component styles, set the
+  body's padding back to 0, and the rail covered the page title and the start of the page. The push
+  is now an important declaration and holds under any theme.
+
 ## [0.7.0] - 2026-11-21
 
 ### Added

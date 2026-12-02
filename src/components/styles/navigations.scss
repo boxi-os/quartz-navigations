@@ -35,12 +35,17 @@ html.quartz-nav-rail-push-right {
     --quartz-nav-rail-offset-right 0.2s ease;
 }
 
+// `!important`: this stylesheet sits in Quartz's `@layer quartz-base`, below an Obsidian theme
+// loaded through @quartz-themes/core (`@layer obsidian`), whose Obsidian app.css sets
+// `html, body { padding: 0 }`. A plain declaration lost there and the rail covered the page; an
+// important one in an earlier layer beats normal declarations of every layer (measured with core
+// 3.2.1, Quartz 5.4.2, themes "Minimal" and a local one).
 html.quartz-nav-rail-push-left body {
-  padding-left: var(--quartz-nav-rail-offset-left);
+  padding-left: var(--quartz-nav-rail-offset-left) !important;
 }
 
 html.quartz-nav-rail-push-right body {
-  padding-right: var(--quartz-nav-rail-offset-right);
+  padding-right: var(--quartz-nav-rail-offset-right) !important;
 }
 
 // A pinned menu restored on page load is simply there, without sliding in or moving the page.

@@ -1,5 +1,5 @@
 import { createRequire } from 'module';
-export { Navigation_default as Navigation } from '../chunk-UIAJC7LD.js';
+export { Navigation_default as Navigation } from '../chunk-HYOC6DFS.js';
 
 createRequire(import.meta.url);
 //# sourceMappingURL=index.js.map
